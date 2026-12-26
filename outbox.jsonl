@@ -1,0 +1,1 @@
+{"to": "admin", "subject": "Passwords", "body": "To:admin|subject:Password Storage Guidelines|body:Passwords should be stored using strong, slow hashing algorithms like Argon2id, bcrypt, or PBKDF2 with a unique salt added to each password to prevent attackers from using precomputed lookup tables."}
